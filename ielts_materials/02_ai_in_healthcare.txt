@@ -1,0 +1,30 @@
+IELTS Academic Reading Passage 2: The Revolution of Artificial Intelligence in Modern Healthcare
+
+The integration of artificial intelligence into healthcare systems represents one of the most significant technological shifts in modern medicine. Over the past decade, AI-powered diagnostic tools have evolved from experimental prototypes into clinically validated systems that are now deployed in hospitals across the globe. This transformation has been driven by remarkable advances in deep learning, computer vision, and natural language processing.
+
+The earliest applications of AI in healthcare focused primarily on medical imaging. Radiologists have traditionally relied on years of training and experience to identify abnormalities in X-rays, CT scans, and MRI images. However, the sheer volume of medical images produced by modern hospitals has created a bottleneck in diagnostic workflows. AI systems trained on millions of annotated images can now detect conditions such as lung cancer, breast tumours, and brain haemorrhages with accuracy rates that match or exceed those of experienced radiologists.
+
+A landmark study published in Nature Medicine in 2020 demonstrated that an AI system developed by Google Health could detect breast cancer in mammograms with greater accuracy than human radiologists, while simultaneously reducing false positives by 5.7% and false negatives by 9.4%. These findings were particularly significant because false positives lead to unnecessary biopsies and patient anxiety, while false negatives can result in delayed treatment and poorer outcomes.
+
+Beyond medical imaging, AI is transforming drug discovery and development. Traditional pharmaceutical research typically requires ten to fifteen years and costs upwards of two billion dollars to bring a single new drug to market. AI algorithms can analyse vast databases of molecular structures and biological interactions to identify promising drug candidates in a fraction of the time. During the COVID-19 pandemic, AI-powered platforms were instrumental in identifying existing drugs that could be repurposed for treating the virus, accelerating the global response to the crisis.
+
+The application of natural language processing in healthcare has also yielded impressive results. Clinical documentation represents a significant burden for healthcare providers, with physicians often spending more time entering data into electronic health records than interacting with patients. Advanced NLP systems can now transcribe doctor-patient conversations in real time, automatically extract relevant clinical information, and generate structured medical notes. This technology not only reduces administrative burden but also improves the accuracy and completeness of medical records.
+
+Despite these promising developments, the widespread adoption of AI in healthcare faces several significant challenges. Data privacy concerns remain paramount, as medical records are among the most sensitive forms of personal information. The development of robust AI systems requires access to vast datasets of patient information, creating tension between the need for innovation and the imperative to protect individual privacy. Regulatory frameworks such as the Health Insurance Portability and Accountability Act in the United States and the General Data Protection Regulation in Europe have established strict guidelines for the handling of health data.
+
+Another critical concern is algorithmic bias. AI systems trained on datasets that do not adequately represent diverse populations may perform poorly for underrepresented groups, potentially exacerbating existing health disparities. Research has shown that some dermatology AI systems perform significantly worse when analysing images of darker skin tones because they were predominantly trained on images of lighter skin. Addressing these biases requires deliberate efforts to ensure training data reflects the diversity of the patient population.
+
+The question of liability also remains unresolved. When an AI system makes an incorrect diagnosis or recommendation, determining responsibility becomes complex. Is the healthcare provider who relied on the AI's recommendation liable, or does responsibility lie with the developers of the algorithm, or with the hospital that deployed the system? Legal frameworks are still evolving to address these novel questions, and different jurisdictions are taking varying approaches to the regulation of medical AI.
+
+Looking forward, the most promising direction for AI in healthcare appears to be augmenting rather than replacing human clinicians. The combination of AI's pattern recognition capabilities with human physicians' clinical judgment, empathy, and ability to consider contextual factors offers the potential for more accurate diagnoses and more personalised treatment plans. As one prominent researcher noted, the goal should be to create systems where the whole is greater than the sum of its parts.
+
+Key Vocabulary:
+- diagnostic (adj.): relating to the identification of a disease
+- mammogram (n.): an X-ray image of the breast
+- algorithmic bias (n.): systematic errors in AI that create unfair outcomes
+- repurpose (v.): to adapt for use in a different purpose
+- paramount (adj.): more important than anything else
+- exacerbate (v.): to make a problem worse
+- augment (v.): to make something greater by adding to it
+
+Common IELTS Question Types: Matching Headings, True/False/Not Given, Summary Completion

@@ -1,0 +1,32 @@
+IELTS Academic Reading Passage 4: The Circular Economy - Rethinking Waste Management
+
+The prevailing economic model of the past two centuries has been fundamentally linear in nature: raw materials are extracted, transformed into products, used by consumers, and ultimately discarded as waste. This take-make-dispose approach has delivered unprecedented economic growth and material prosperity, lifting billions of people out of poverty. However, it has also generated environmental challenges of planetary scale, including resource depletion, pollution of land and oceans, and the acceleration of climate change through greenhouse gas emissions.
+
+The circular economy offers a radical alternative to this linear model. Rather than treating materials as disposable inputs that become waste at the end of a product's life, the circular economy envisions a system in which materials are continuously cycled back into productive use. This concept draws inspiration from natural ecosystems, where the waste produced by one organism becomes food for another, creating closed-loop systems that have sustained life on Earth for billions of years.
+
+The principles of the circular economy can be broadly categorised into three interconnected strategies. The first is designing out waste and pollution from the very beginning. This requires rethinking product design to eliminate toxic materials, reduce the number of different materials used in a single product, and ensure that components can be easily separated for recycling or refurbishment. Companies such as Fairphone have demonstrated that smartphones can be designed with modular components that users can repair or upgrade themselves, dramatically extending the product's useful life.
+
+The second principle involves keeping products and materials in use for as long as possible. This can be achieved through a variety of business models including repair services, product sharing platforms, and remanufacturing operations. The clothing industry provides an instructive example. Fast fashion has normalised the idea that garments are disposable items to be worn a handful of times before being discarded. In response, a growing number of companies are offering clothing rental subscriptions, repair services, and take-back programmes that recover fibres from used garments to create new textiles.
+
+The third principle focuses on regenerating natural systems. Agricultural practices that deplete soil health and rely heavily on synthetic fertilisers are fundamentally incompatible with circular economy principles. Regenerative agriculture, by contrast, seeks to improve soil health through techniques such as crop rotation, cover cropping, and reduced tillage. These practices not only sequester carbon from the atmosphere but also enhance biodiversity and improve water retention in soils.
+
+The economic case for the circular economy is increasingly compelling. Research by the Ellen MacArthur Foundation estimates that transitioning to circular economy principles could generate economic benefits worth trillions of dollars by 2030. Companies that adopt circular practices can reduce their exposure to volatile commodity prices, create new revenue streams through service-based business models, and strengthen their relationships with increasingly environmentally conscious consumers. Moreover, circular economy activities tend to be more labour-intensive than traditional waste disposal, potentially creating significant employment opportunities in repair, refurbishment, and recycling sectors.
+
+Despite these compelling arguments, the transition to a circular economy faces formidable obstacles. Existing infrastructure, regulatory frameworks, and economic incentives are overwhelmingly designed to support linear production and consumption patterns. In many countries, it remains cheaper to send materials to landfill than to recycle them, creating a perverse economic incentive that undermines circular principles. Furthermore, globalised supply chains mean that products often contain components manufactured in dozens of different countries, making it extremely difficult to coordinate the recovery and recycling of materials at the end of a product's life.
+
+Policy interventions will be essential to accelerate the transition. Extended Producer Responsibility schemes, which require manufacturers to take responsibility for their products throughout their entire lifecycle including disposal, have shown promise in increasing recycling rates for electronics, packaging, and batteries. The European Union's Circular Economy Action Plan, adopted in 2020, represents one of the most ambitious policy frameworks for promoting circularity, setting targets for reducing waste, increasing recycled content in products, and establishing a right to repair for consumers.
+
+Individual consumers also have a crucial role to play. Every purchasing decision represents a vote for the kind of economy people wish to participate in. Choosing products designed for durability and repairability, supporting companies with transparent supply chains, and properly sorting waste for recycling are all actions that collectively send powerful signals to markets. However, it would be a mistake to place the entire burden of transition on individual consumers when systemic changes in production and infrastructure are needed.
+
+The transition from a linear to a circular economy represents one of the defining challenges and opportunities of the twenty-first century. Like all profound transformations, it will require changes not only in technology and business models but also in cultural attitudes toward consumption, ownership, and waste. The societies that successfully navigate this transition will not only reduce their environmental impact but also build more resilient economies capable of thriving within the finite boundaries of our planet.
+
+Key IELTS Vocabulary:
+- linear economy (n.): an economy based on take-make-dispose pattern
+- circular economy (n.): an economic system aimed at eliminating waste through reuse
+- refurbishment (n.): the process of renovating and improving a product
+- regenerative (adj.): able to regrow or restore itself
+- sequester (v.): to capture and store (particularly carbon)
+- formidable (adj.): inspiring fear or respect through being impressively powerful
+- perverse incentive (n.): an incentive that has an unintended and undesirable result
+
+IELTS Skills Practiced: Skimming, Scanning, Identifying Writer's Claims, Summary Completion

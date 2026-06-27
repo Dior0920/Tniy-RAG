@@ -1,0 +1,32 @@
+IELTS Academic Reading Passage 3: The Psychology of Decision-Making Under Uncertainty
+
+Human beings make thousands of decisions every day, from the mundane choice of what to eat for breakfast to life-altering decisions about careers, relationships, and investments. For much of the twentieth century, economists and psychologists operated under the assumption that humans are fundamentally rational actors who weigh available evidence and make decisions that maximise their expected utility. This model, known as rational choice theory, dominated academic thinking across multiple disciplines for decades.
+
+The foundations of rational choice theory began to crack in the 1970s when two Israeli psychologists, Daniel Kahneman and Amos Tversky, published a series of groundbreaking papers that revolutionised our understanding of human decision-making. Through carefully designed experiments, they demonstrated that people consistently deviate from rational behaviour in predictable and systematic ways. Their research gave birth to the field of behavioural economics and ultimately earned Kahneman the Nobel Prize in Economics in 2002.
+
+One of the most important concepts to emerge from their work is loss aversion - the finding that people experience the pain of losing something approximately twice as intensely as the pleasure of gaining something of equivalent value. This asymmetry has profound implications for how people make decisions in contexts ranging from financial investments to healthcare choices. For instance, investors are often too reluctant to sell losing stocks because the psychological pain of realising a loss outweighs the rational assessment of future prospects.
+
+Another systematic bias that Kahneman and Tversky identified is the framing effect, which demonstrates that the way information is presented can dramatically influence the choices people make. In one classic experiment, participants were told to imagine that a rare disease is expected to kill 600 people. When given the choice between a programme that would save 200 lives for certain and one that had a one-third probability of saving all 600 lives, the vast majority chose the certain option. However, when the same options were framed in terms of deaths rather than lives saved, the results reversed, with most participants choosing the risky option. The objective outcomes were identical in both cases; only the framing differed.
+
+The availability heuristic represents yet another cognitive shortcut that can lead to systematic errors in judgment. People tend to estimate the probability of events based on how easily examples come to mind. This explains why individuals often overestimate the likelihood of dramatic but rare events, such as plane crashes or terrorist attacks, while underestimating the probability of more common but less memorable risks, such as heart disease or car accidents. Media coverage plays a significant role in shaping these perceptions, as events that receive extensive news coverage become more cognitively available.
+
+More recent research has explored the neural underpinnings of decision-making using functional magnetic resonance imaging and other brain imaging technologies. These studies have revealed that decision-making involves a complex interplay between multiple brain regions, including the prefrontal cortex, which is associated with rational deliberation, and the amygdala, which processes emotional responses. The somatic marker hypothesis, proposed by Antonio Damasio, suggests that emotional signals from the body play a crucial role in guiding decision-making, particularly in situations involving risk and uncertainty.
+
+The practical applications of decision-making research extend far beyond academic psychology. In the realm of public policy, insights from behavioural economics have been used to design interventions that nudge people toward better choices without restricting their freedom. The United Kingdom's Behavioural Insights Team, often referred to as the Nudge Unit, has applied these principles to increase organ donation registrations, improve tax compliance, and encourage energy conservation. Similar initiatives have been adopted by governments around the world.
+
+In the business world, understanding cognitive biases has become essential for improving organisational decision-making. Companies increasingly employ decision-making frameworks that explicitly account for common biases such as overconfidence, confirmation bias, and groupthink. Techniques such as pre-mortem analysis, in which teams imagine that a project has failed and work backwards to identify potential causes, have been shown to improve the quality of strategic decisions.
+
+The COVID-19 pandemic provided a stark real-world demonstration of how cognitive biases can influence public health decisions. Confirmation bias led many individuals to seek out information that supported their pre-existing beliefs about the virus, while the availability heuristic caused people to overestimate the risks of extremely rare vaccine side effects that received disproportionate media attention. Understanding these psychological mechanisms is crucial for designing more effective public health communications in future crises.
+
+Perhaps the most important lesson from decades of decision-making research is that while cognitive biases are universal features of human psychology, awareness of these biases can help individuals and organisations make better choices. The goal is not to eliminate intuition or emotion from decision-making entirely, as these can provide valuable signals, but rather to develop decision-making processes that harness both analytical reasoning and emotional intelligence in appropriate measure.
+
+Essential IELTS Vocabulary:
+- mundane (adj.): ordinary, everyday
+- rational choice theory (n.): the view that people make logical decisions to maximise benefits
+- loss aversion (n.): the tendency to prefer avoiding losses over acquiring equivalent gains
+- heuristic (n.): a mental shortcut that allows people to solve problems quickly
+- framing effect (n.): the influence of presentation on decision-making
+- cognitive bias (n.): a systematic pattern of deviation from rational judgment
+- neural underpinnings (n.): the brain mechanisms that support a function
+
+Typical IELTS Question Formats: Yes/No/Not Given, Matching Information, Multiple Choice
